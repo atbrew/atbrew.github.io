@@ -91,6 +91,8 @@ I think the same is true for those of us leading teams. When building was slow w
 
 ## Still building
 
-None of this has put me off building, if anything I'm doing more of it. I'm back at the automated chessboard I [started writing about in 2024](/posts). Claude has been helping me build the CAD models and identify the parts, and when I went to the shop I was even taking photographs of the screws so that I could test them against the parts.
+None of this has put me off building, if anything I'm doing more of it. I coded [Nibscript](https://nibscript.ie), which connects Claude to a reMarkable tablet, while I was cooking a stew.
+
+I'm also back at the automated chessboard I [started writing about in 2024](/posts). Claude has been helping me build the CAD models and identify the parts, and when I went to the shop I was even taking photographs of the screws so that I could test them against the parts.
 
 So the chessboard is up next, and hopefully it won't take me fifteen years.
