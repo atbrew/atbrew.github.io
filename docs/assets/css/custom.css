@@ -47,6 +47,7 @@ body {
 
 /* Content wrapper takes remaining space */
 .page-content .wrapper {
+    min-width: 0; /* let long code lines scroll, not stretch the page */
     flex: 1;
     max-width: 100%;
     padding-right: 0 !important;

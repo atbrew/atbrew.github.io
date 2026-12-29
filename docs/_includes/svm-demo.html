@@ -1,0 +1,18 @@
+<div id="svm-demo">
+  <style>
+    #svm-demo { margin: 1.5em 0; max-width: 720px; }
+    #svm-demo canvas { display: block; box-sizing: border-box; width: 100%; height: auto; border: 1px solid #999; background: #fff; cursor: crosshair; touch-action: manipulation; }
+    #svm-demo label { margin-right: 1em; }
+    #svm-demo button { font-size: 1em; padding: 0.4em 1em; margin: 0.6em 0.5em 0.3em 0; }
+    #svm-demo .svm-status { margin: 0.3em 0 0; }
+  </style>
+  <label><input type="radio" name="svm-class" value="x" checked> Place an x</label>
+  <label><input type="radio" name="svm-class" value="o"> Place an o</label>
+  <canvas width="800" height="500" role="img" aria-label="Interactive demo: place x's and o's, then train a support vector machine to draw a line between them"></canvas>
+  <button type="button" class="svm-train" disabled>Train</button>
+  <button type="button" class="svm-clear">Clear</button>
+  <p class="svm-status" role="status">Click or tap to place at least one x and one o, then press Train.</p>
+</div>
+<script src="{{ "/assets/js/svm-demo/jsmine_kernels.js" | relative_url }}"></script>
+<script src="{{ "/assets/js/svm-demo/jsmine_smo.js" | relative_url }}"></script>
+<script src="{{ "/assets/js/svm-demo/demo.js" | relative_url }}"></script>
