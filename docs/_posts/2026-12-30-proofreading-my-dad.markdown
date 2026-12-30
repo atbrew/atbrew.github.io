@@ -3,9 +3,11 @@ layout: post
 title:  "Proofreading my dad"
 date:   2026-12-30 01:00:00 +0000
 blurb: "Forty-odd years of sermons, two rounds of AI and a pen"
-og_image: /assets/img/content/sermons/sermon_wide.jpg
+og_image: /assets/img/content/nibscript/proofreading_wide.jpg
 published: true
 ---
+
+<img src="{{ "/assets/img/content/nibscript/proofreading_wide.jpg" | relative_url }}" alt="A robot hand with a pencil and a human hand with a red pen correcting a page in an old typewriter" style="width:100%"/>
 
 My dad has been preaching since the late 1970s, and for most of that time his sermons lived wherever he had put them down. Some were typed and printed on rolls of printer paper that he later scanned in, some were Word documents from various decades, and during COVID he was giving his services online.
 

@@ -3,8 +3,11 @@ layout: post
 title:  "The bit I was still doing by hand"
 date:   2026-12-30 00:50:00 +0000
 blurb: "How a morning newspaper turned into a project"
+og_image: /assets/img/content/nibscript/paperboy_wide.jpg
 published: true
 ---
+
+<img src="{{ "/assets/img/content/nibscript/paperboy_wide.jpg" | relative_url }}" alt="A robot paperboy on a bicycle delivering an e-ink newspaper to a Dublin front door" style="width:100%"/>
 
 One of the best things I did early in my PhD was to uninstall Facebook. I'd worked out that the notifications were an addiction as well as a distraction, so it went, and Twitter went with it.
 

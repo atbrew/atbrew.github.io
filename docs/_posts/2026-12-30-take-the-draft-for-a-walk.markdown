@@ -3,8 +3,11 @@ layout: post
 title:  "Take the draft for a walk"
 date:   2026-12-30 00:40:00 +0000
 blurb: "Preparing a talk with AI, without letting it do the thinking"
+og_image: /assets/img/content/nibscript/walk_wide.jpg
 published: true
 ---
+
+<img src="{{ "/assets/img/content/nibscript/walk_wide.jpg" | relative_url }}" alt="Someone walking through a winter park with a draft trotting beside them on a lead" style="width:100%"/>
 
 One Thursday before Christmas I had a talk to prepare, and I didn't start at my desk, I went to the park.
 
