@@ -19,7 +19,7 @@ The oldest sermon with a date on it is from Remembrance Sunday in November 1979.
 
 A machine reads from left to right, so as far as it was concerned the sermon began in the middle of a sentence with "were doubtless looking forward to a time when the war would be over". It got to the title about half way down, and then it read page four before page three. Along the way Ireland became "Treland", Europe became "Burope", and Martha, who mourned the death of her brother Lazarus, "moviamed" him instead.
 
-I used Tesseract and Google's Vision API to turn the scans into text, and then I handed that text to a GPT model to clean up. I had asked it to fix the sort of mistakes that scanners make, to work out the date (most of them didn't have one, just hints) and to write a short summary. With this one it also put the pages back in the right order and sorted out poor Martha. There are over 700 sermons and notes on the site now, and there's no way I'd have got through those by hand.
+It was Tesseract that turned this scan into text (Google's Vision API got a go in the archive as well), and then I handed that text to a GPT model to clean up. I had asked it to fix the sort of mistakes that scanners make, to work out the date (most of them didn't have one, just hints) and to write a short summary. With this one it also put the pages back in the right order and sorted out poor Martha. There are over 700 sermons and notes on the site now, and there's no way I'd have got through those by hand.
 
 ## A particularly Sunday
 
@@ -29,7 +29,7 @@ If you read that 1979 sermon on the site today, there's a line that says "while 
 
 <img src="{{ "/assets/img/content/sermons/particular-sunday.jpg" | relative_url }}" alt="Close-up of the typescript: 'while this particular Sunday is called', with the letters ly typed over with x's" style="width:100%"/>
 
-Dad had typed "particularly", noticed, and gone back over the last two letters with x's, because that's how you deleted something on a typewriter. You or I can see that straight away. The scanner saw a smudge and guessed "particularty", and the GPT model, trying to be helpful, corrected it to the nearest real word. Between them they had put back the mistake he took out in 1979!
+Dad had typed "particularly", noticed, and gone back over the last two letters with x's, because that's how you deleted something on a typewriter. You or I can see that straight away. Tesseract saw a smudge and guessed "particularty", and the GPT model, trying to be helpful, corrected it to the nearest real word. Between them they had put back the mistake he took out in 1979!
 
 It was Claude that spotted this one, when we were checking the facts for this post against the original scan. The cleaned-up text reads well, so there's nothing in it to make you stop, and you only find it if you go back to what he actually typed.
 
