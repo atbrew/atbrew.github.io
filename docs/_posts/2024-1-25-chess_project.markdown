@@ -11,16 +11,16 @@ published: true
 <br />
 <br />
 
-One of [my goals](/about/#my-goals) for 2024 is to blog 4 blog worthy projects. This is to stretch myself beyond my comfort zone and to learn something fun along the way. I've also always had an itch to "build something" real, tangible and touchable that uses software. The stars have beeb aligning for this project I feel. A spanish colleague before Christmas, convinced me that what (ahem) my kids needed was a 3-d printer.  
+One of [my goals](/about/#current-focus-areas) for 2024 is to blog 4 blog-worthy projects. This is to stretch myself beyond my comfort zone and to learn something fun along the way. I've also always had an itch to "build something" real, tangible and touchable that uses software. The stars have been aligning for this project I feel. A Spanish colleague, before Christmas, convinced me that what (ahem) my kids needed was a 3-d printer.  
 
-The lego set I loved the most as a child was obviously lego technic, and of the sets I recall most vividly was probably the simplest to build; a 2d plotter. I'm also always looking for projects where I can get the kids involved and excited. Now comes the last bit of the puzzle. My eldest son Ryan has got a fondness for chess, to the point I just don't have a hope at beating him.
+The Lego set I loved the most as a child was obviously Lego Technic, and of the sets I recall most vividly was probably the simplest to build; a 2d plotter. I'm also always looking for projects where I can get the kids involved and excited. Now comes the last bit of the puzzle. My eldest son Ryan has got a fondness for chess, to the point I just don't have a hope at beating him.
 
-This leads me to my first project codenamed "Daddy". I'm going to try to build an automated chess board inspired by [square off](https://amzn.to/3SayIak). I intend to print component parts (I might end up buying them) to build a 2d plotter that will be controlled by a raspberry pi. On the arm instead of a pen I will put an electromagnet that will operate the chess pieces from the underside of the board. I've heard of hall effect transistors that will be able to identify where the pieces are lifted and placed down.
+This leads me to my first project codenamed "Daddy". I'm going to try to build an automated chess board inspired by [square off](https://amzn.to/3SayIak). I intend to print component parts (I might end up buying them) to build a 2d plotter that will be controlled by a Raspberry Pi. On the arm instead of a pen I will put an electromagnet that will operate the chess pieces from the underside of the board. I've heard of hall effect transistors that will be able to identify where the pieces are lifted and placed down.
 
 Now Ryan will be able to play against Daddy, and should I play against him, I will have a button aptly named "what would Daddy do" to help me play the best move given my current position. 
 
 # Ask the Robot overlords for a plan!
-Let's use chat GPT to help me come up with a project plan 
+Let's use ChatGPT to help me come up with a project plan 
 
 ```
 I want to build an automated chess board like the one at square off grand kingdom set https://squareoffnow.com/product/gks 
@@ -54,7 +54,7 @@ Using the above please ask me any clarifying questions and then formulate a plan
 ``` 
 It asked me some follow-up questions and then came up with this plan
 
-### Chat GPT Plan 
+### ChatGPT Plan 
 
 Based on your responses, I'll craft a structured plan that balances learning and hands-on work, and is suitable for blogging about your progress. Given your goals and the time you can devote each week, I'll outline a 12-week plan. This plan assumes a progressive learning curve, starting with basics and moving towards more complex tasks.
 
