@@ -1,0 +1,44 @@
+---
+layout: default
+title: Writing
+description: Posts on machine learning, leading teams and building things, by Anthony Brew.
+---
+<header class="top">
+  {% include nav.html %}
+  <div class="wrap hero">
+    <h1>I learn by building things, then writing it down</h1>
+    <p class="lead">If I can explain it here, I know I've learned it. Expect machine learning, leading teams and the odd burnt finger.</p>
+  </div>
+</header>
+<main id="main">
+{%- assign latest = site.posts.first %}
+<section class="band"><div class="wrap split" style="align-items: center">
+  <img class="cover cover-large" src="{{ latest.og_image | relative_url }}" alt="">
+  <article class="post-card">
+    <time datetime="{{ latest.date | date_to_xmlschema }}">Newest, {{ latest.date | date: "%-d %B %Y" }}</time>
+    <h2><a href="{{ latest.url | replace: '.html', '' | relative_url }}">{{ latest.title }}</a></h2>
+    <p class="intro">{{ latest.blurb }}</p>
+  </article>
+</div></section>
+<section class="band" style="padding-top: 0"><div class="wrap">
+  <h2>Earlier posts</h2>
+  <div class="post-grid">
+    {%- for post in site.posts offset: 1 %}
+    <article class="post-card">
+      <img class="cover" src="{{ post.og_image | relative_url }}" alt="" loading="lazy">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+      <h3><a href="{{ post.url | replace: '.html', '' | relative_url }}">{{ post.title }}</a></h3>
+      <p>{{ post.blurb }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</div></section>
+<section class="band band-mint"><div class="wrap">
+  <h2>Things I've built</h2>
+  <div class="cards">
+    <article class="ruled"><h3>Nibscript</h3><p>A personal project that connects Claude to a reMarkable tablet, handwriting and all.</p><a class="more" href="https://nibscript.ie">Visit Nibscript</a></article>
+    <article class="ruled"><h3>A tiny support vector machine</h3><p>Written in JavaScript, with a demo that draws the line while you watch.</p><a class="more" href="https://github.com/atbrew/Javascript-Support-Vector-Machine">See the code</a></article>
+    <article class="ruled"><h3>The Automated Anglican</h3><p>My dad's old sermons, turned into a website with OCR and GPT-4.</p><a class="more" href="https://kevin-brew.github.io">Read the sermons</a></article>
+  </div>
+</div></section>
+</main>

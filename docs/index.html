@@ -1,0 +1,101 @@
+---
+layout: default
+---
+<header class="top">
+  {% include nav.html %}
+  <div class="wrap home-hero">
+    <div>
+      <h1>Making AI work, and knowing when it doesn't</h1>
+      <p class="lead">I'm Anthony and I'm based in Dublin. I lead the AI platform teams at Zapier, and I advise companies and startups on AI. I've spent more than 20 years getting AI out of the lab and into products people use, and a good part of that working out when it's wrong.</p>
+      <p class="aside">I have a PhD in machine learning / AI, and I'm a former member of Zalando's supervisory board.</p>
+      <div class="actions">
+        <a class="button" href="#work">See the work</a>
+        <a href="{{ '/posts' | relative_url }}">Read the writing</a>
+      </div>
+    </div>
+    <div class="figure"><img src="{{ '/assets/img/site/figure.png' | relative_url }}" width="276" height="888" alt="Illustration of Anthony in a flamingo shirt, holding a coffee"></div>
+  </div>
+</header>
+<main id="main">
+<section class="facts" aria-label="Where I've worked">
+  <div class="wrap">
+    <p>Where I've worked</p>
+    <ul class="plain">
+      <li>Zapier</li>
+      <li>Shutterstock</li>
+      <li>Streetbees</li>
+      <li>Zalando</li>
+      <li>IBM</li>
+    </ul>
+  </div>
+</section>
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>What I think matters</h2>
+    <p class="intro">All teams don't have a shortage of ideas on how AI can help. The hard bit is prioritising for impact, ensuring they are measurable, getting them live, and knowing what happens on the day the model gets it wrong. That's the bit I like.</p>
+  </div>
+  <ol class="plain numbered">
+    <li><span aria-hidden="true">1/</span><div><h3>Work out where AI pays</h3><p>Agree which bets are worth making, which to stop, and how you'll know either way.</p></div></li>
+    <li><span aria-hidden="true">2/</span><div><h3>Make it safe to ship</h3><p>Moderation, governance and human review, so you can stand behind what your AI does when a customer asks.</p></div></li>
+    <li><span aria-hidden="true">3/</span><div><h3>Bring the engineers along</h3><p>Let people join in by choice. At Shutterstock 75% of engineering did, and they came back with 45 prototypes.</p></div></li>
+  </ol>
+</div></section>
+<section id="work" class="band band-mint"><div class="wrap">
+  <h2>Work my teams have shipped</h2>
+  <article class="result"><h3>0% to ~60%</h3><div><p><strong>Shutterstock.</strong> That's how much of image moderation went from people to automated decisions, with recall close to 100% on critical brand-safety categories such as child safety.</p><a class="more" href="{{ '/work/shutterstock/' | relative_url }}">Read how we did it</a></div></article>
+  <article class="result"><h3>Weeks to days</h3><p><strong>Streetbees.</strong> We automated surveys, delivery and reports for clients such as PepsiCo and Unilever, using GPT-3. It led to a new product, Streetbees-X.</p></article>
+  <article class="result"><h3>Up to 40x</h3><p><strong>Zalando.</strong> Audience targeting that beat the previous system by up to 40 times in early campaigns. I went from senior scientist to running a team of 25.</p></article>
+  <article class="result"><h3>16 patents</h3><p><strong>IBM.</strong> Two of us started an event analytics product that finds the faults that matter in big networks. It grew to 14 people and cut repair time by 10%.</p></article>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2 style="margin-bottom: 16px">I follow the red thread</h2>
+  <p class="intro">I'm a strong disbeliever in busy-work. Every piece of work should connect back up to what the company is trying to do, and if it doesn't, either the work is wrong or the strategy has a hole in it.</p>
+  <ol class="plain thread">
+    <li><h3>Start from the customer</h3><p>We work backwards from a problem somebody actually has.</p></li>
+    <li><h3>Place a small bet</h3><p>A few named people, a fixed number of weeks and a clear way to win or lose.</p></li>
+    <li><h3>Leave the team alone</h3><p>Small teams go really fast when nobody interrupts them. I review, I don't micro-manage.</p></li>
+    <li><h3>Learn out loud</h3><p>Win or lose, everyone hears what we learned, and it shapes the next bet.</p></li>
+  </ol>
+</div></section>
+<section id="talks" class="band band-pink"><div class="wrap split">
+  <div>
+    <h2>Talking about it in public</h2>
+    <p class="intro">I like a room with awkward questions in it. Here are the ones I've been in lately.</p>
+  </div>
+  <div class="talks">
+    <article>
+      <p class="when">Convention Centre Dublin</p>
+      <h3>Delivering AI ROI: navigating scale, scope and strategic pivots</h3>
+      <p>Panel at The Ireland AI Conference, with technology leaders from Novartis, Creditsafe, Vectra AI, BWG Foods and Intuition Publishing.</p>
+      <a class="more" href="https://startupnetwork.eu/sne_events/the-ireland-ai-conference-2026/">See the event</a>
+    </article>
+    <article>
+      <p class="when">Guinness Enterprise Centre, Dublin</p>
+      <h3>Hiring the right talent in the age of AI</h3>
+      <p>Panel at an AWS morning for founders run by Kimber and MCS Group, with Sergey Volkodav of Darkhunt and Dee Coakley of Payoneer.</p>
+      <a class="more" href="https://luma.com/j0lg65qm">See the event</a>
+    </article>
+  </div>
+</div></section>
+<section id="writing" class="band"><div class="wrap">
+  <h2>Things I've made and written</h2>
+  <div class="split">
+    {%- assign latest = site.posts.first %}
+    <article class="post-card">
+      <img class="cover cover-large" src="{{ latest.og_image | relative_url }}" alt="">
+      <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%-d %B %Y" }}</time>
+      <h3 style="font-size: 32px"><a href="{{ latest.url | replace: '.html', '' | relative_url }}">{{ latest.title }}</a></h3>
+      <p>{{ latest.blurb }}</p>
+    </article>
+    <div class="small-posts">
+      {%- for post in site.posts offset: 1 limit: 3 %}
+      <article class="small-post">
+        <img src="{{ post.og_image | relative_url }}" alt="" loading="lazy">
+        <div><h3><a href="{{ post.url | replace: '.html', '' | relative_url }}">{{ post.title }}</a></h3><p>{{ post.blurb }}</p></div>
+      </article>
+      {%- endfor %}
+      <a class="more" href="{{ '/posts' | relative_url }}">All my writing and projects</a>
+    </div>
+  </div>
+</div></section>
+</main>

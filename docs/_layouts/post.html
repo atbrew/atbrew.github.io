@@ -1,29 +1,25 @@
-<!DOCTYPE html>
-<html>
-{% include head.html %}
-
-<body>
-{% include header.html %}
-
-{% include floating-profile.html %}
-
-<div class="page-content">
-  <div class="wrapper">
-    <div class="post">
-      <header class="post-header">
-        <h1 class="post-title">{{ page.title }}</h1>
-        <p class="post-meta">{{ page.date | date: "%b %-d, %Y" }}{% if page.author %} • {{ page.author }}{% endif %}{% if page.meta %} • {{ page.meta }}{% endif %}</p>
-      </header>
-
-      <article class="post-content">
-        {{ content }}
-      </article>
-    </div>
-  </div>
-</div>
-
-{% include footer.html %}
-
-{% include foot.html %}
-</body>
-</html>
+---
+layout: default
+---
+<header class="top">
+  {% include nav.html %}
+  <div class="wrap hero"><div class="narrow">
+    <p style="margin-bottom: 14px"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, by {{ site.author }}</p>
+    <h1>{{ page.title }}</h1>
+    {%- if page.blurb %}
+    <p class="lead">{{ page.blurb }}</p>
+    {%- endif %}
+  </div></div>
+</header>
+<main id="main" class="wrap band"><article class="narrow prose">
+{{ content }}
+</article></main>
+<aside class="band-mint"><div class="wrap" style="padding-top: 48px; padding-bottom: 48px"><div class="narrow">
+  {%- if page.next %}
+  <p>Next: <a href="{{ page.next.url | replace: '.html', '' | relative_url }}">{{ page.next.title }}</a></p>
+  {%- endif %}
+  {%- if page.previous %}
+  <p>Before this: <a href="{{ page.previous.url | replace: '.html', '' | relative_url }}">{{ page.previous.title }}</a></p>
+  {%- endif %}
+  <p><a class="more" href="{{ '/posts' | relative_url }}">All my writing</a></p>
+</div></div></aside>

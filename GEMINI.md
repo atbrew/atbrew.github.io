@@ -38,7 +38,7 @@ python src/remove_background.py
 
 ### Jekyll
 
-The Jekyll site uses the `bay_jekyll_theme`. The site's configuration is in `docs/_config.yml`. Blog posts are written in Markdown and are located in the `docs/_posts` directory.
+The Jekyll site has its own layouts and stylesheet (`docs/_layouts`, `docs/_includes`, `docs/assets/css/site.css`) and no theme. The configuration, including the menu, is in `docs/_config.yml`. Blog posts are written in Markdown and are located in the `docs/_posts` directory. The CV exists twice: `docs/cv-page.html` is the web page, and `docs/cv.markdown` is only the source of the PDF.
 
 ### Python
 

@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<header class="top">
+  {% include nav.html %}
+  <div class="wrap hero"><div class="narrow">
+    <h1>{{ page.title }}</h1>
+    {%- if page.description %}
+    <p class="lead">{{ page.description }}</p>
+    {%- endif %}
+  </div></div>
+</header>
+<main id="main" class="wrap band"><div class="narrow prose">
+{{ content }}
+</div></main>
