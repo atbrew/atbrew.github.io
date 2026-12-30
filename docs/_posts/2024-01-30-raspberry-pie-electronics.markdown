@@ -1,5 +1,6 @@
 ---
 layout: post
+math: true
 title:  "Getting ready to bake a transistor infused Raspberry Pi"
 date:   2024-01-30 10:00:40
 blurb: "Getting down to basics with operating my pi to control stuff"

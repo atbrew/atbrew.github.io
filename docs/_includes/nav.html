@@ -1,0 +1,8 @@
+<nav class="wrap nav" aria-label="Main">
+  <a class="name" href="{{ '/' | relative_url }}">Anthony Brew</a>
+  <ul class="plain">
+    {%- for item in site.nav %}
+    <li><a href="{% if item.url contains "#contact" %}#contact{% else %}{{ item.url | relative_url }}{% endif %}"{% if page.url == item.url or page.url == item.page %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>

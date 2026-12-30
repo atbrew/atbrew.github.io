@@ -3,7 +3,6 @@ GEM
   specs:
     addressable (2.8.7)
       public_suffix (>= 2.0.2, < 7.0)
-    bay_jekyll_theme (1.2.1)
     bigdecimal (3.3.1)
     colorator (1.1.0)
     concurrent-ruby (1.3.5)
@@ -85,7 +84,6 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  bay_jekyll_theme
   http_parser.rb (~> 0.6.0)
   jekyll (~> 4.3.2)
   jekyll-feed (~> 0.12)

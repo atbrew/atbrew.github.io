@@ -1,0 +1,39 @@
+---
+layout: default
+title: Generating images a customer's lawyer can live with
+description: How Anthony Brew's teams made generative AI good, cheap to improve and safe to promise at Shutterstock.
+permalink: /work/shutterstock/
+---
+<header class="top">
+  {% include nav.html %}
+  <div class="wrap hero">
+    <p style="margin-bottom: 14px">Shutterstock, 2023 to 2026. Senior Director of AI, reporting to the CTO.</p>
+    <h1 style="max-width: 17em">{{ page.title }}</h1>
+    <p class="lead">Generative AI could have sunk a stock photo business or become its next one. My teams had to make it good, make it cheap to improve, and make it safe enough to put a legal promise behind.</p>
+  </div>
+</header>
+<main id="main">
+<section class="band"><div class="wrap cards" style="grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr))">
+  <p class="ruled tile"><strong>~60%</strong>of image moderation decisions automated, starting from none</p>
+  <p class="ruled tile"><strong>~100%</strong>recall on critical brand-safety categories such as child safety</p>
+  <p class="ruled tile"><strong>+20%</strong>over the baseline from picking the right model automatically</p>
+  <p class="ruled tile"><strong>70%+</strong>of image generator users back again each month</p>
+</div></section>
+<section class="band band-mint"><div class="wrap split" style="align-items: center">
+  <div>
+    <h2>Let the software choose the model</h2>
+    <p class="intro">New image models kept arriving, and each one was better at something. Instead of arguing about which to use, we built a recommender that reads the prompt, picks the best generator for it and learns from what people click. When a better model turns up, it finds its own place.</p>
+  </div>
+  <div class="bars">
+    <div><p class="bar-label"><span>Our starting point</span><strong>100</strong></p><div class="bar"><span style="width: 83.3%"></span></div></div>
+    <div><p class="bar-label"><span>Picking the model per prompt</span><strong>120</strong></p><div class="bar"><span class="hot" style="width: 100%"></span></div></div>
+    <p style="font-size: 16px">Result indexed to the baseline. Against vendor models alone the gain was 30%.</p>
+  </div>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="row"><h3>One front door for AI</h3><p>Every call to OpenAI, Google and the rest went through a single gateway, so there was one place for the rules, the costs and the safety checks. The same foundations carried the public API and the official Shutterstock app in ChatGPT.</p></div>
+  <div class="row"><h3>People kept the hard calls</h3><p>Automation took the clear decisions first and people kept the difficult ones. The promise to customers stayed the same while far more of the work was automated.</p></div>
+  <div class="row"><h3>Bringing the engineers along</h3><p>I started an AI community of practice with a small group of early adopters and let it spread through mentoring. 75% of engineering joined by choice. It produced 45 prototypes, and 16 of them made it onto the roadmap.</p></div>
+  <div class="row"><h3>What I took from it</h3><div><p>Most teams won't be generating images, but they'll probably have several models to choose from, a promise to keep to customers and people who need to come along. I'd tackle those in much the same order again.</p><a class="more" href="{{ '/#work' | relative_url }}">See the rest of the work</a></div></div>
+</div></section>
+</main>

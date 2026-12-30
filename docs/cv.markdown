@@ -1,7 +1,6 @@
 ---
-layout: default
-title: CV
-permalink: /cv/
+# Source of cv.pdf only. The web page is cv-page.html.
+published: false
 ---
 
 # Dr. Anthony Brew
@@ -14,7 +13,7 @@ permalink: /cv/
 
 **<u>Overview</u>**
 
-***Highlights:*** Ph.D. Machine Learning (16 publications) · M.Sc High Performance Computing · Inventor on 16 patents · University Mathematics Tutor (Trinity College Dublin) · Zalando SE Supervisory Board (2018-2020) · Stanford XCS224N — Natural Language Processing with Deep Learning (2020)
+***Highlights:*** Ph.D. Machine Learning / AI (16 publications) · M.Sc High Performance Computing · Inventor on 16 patents · University Mathematics Tutor (Trinity College Dublin) · Zalando SE Supervisory Board (2018-2020) · Stanford XCS224N — Natural Language Processing with Deep Learning (2020)
 
 ***Hard Skills:*** Generative AI, LLMs & Agentic Systems, Model Context Protocol (MCP), AI Gateway Orchestration, Recommender Systems & Contextual Bandits, AI Content Authenticity, Automated Content Moderation, Audience Targeting, Text and Image Processing, Classical Machine Learning & Deep Learning, Anomaly Detection/Statistical Process Control, Software Engineering & Distributed Systems
 
@@ -26,20 +25,27 @@ permalink: /cv/
 
 **<u>Experience</u>**
 
-**Senior Director of AI** :: Shutterstock :: Dublin, Ireland :: *July 2023 - Present*  
-*Reports to CTO. Org of 27 across 3 product teams (Generative Experience, Public API, Optimisation) plus a Principal Engineering group (peak 40).*
+**Senior Director of Engineering, AI Orchestration** :: Zapier :: *August 2026 - Present*  
+*Leads the AI platform teams.*
 
-Shutterstock is a two-sided stock-media marketplace; Generative AI both disrupts and extends the business model.
+- **AI Platform**: Using AI to make automated decisions better, faster and cheaper, and to make Zaps easier to build and able to fix themselves.
 
-Image generator at 70%+ monthly retention; fastest-growing media on Shutterstock. I own technical strategy for safe, indemnified GenAI on vendor models (OpenAI, Google, Black Forest Labs, ByteDance, and others), with foundational models previously co-built with Databricks and Nvidia. Three product pillars:
+- **Evaluation**: Provides the tools the company uses to run evals and improve against them, along with [AutomationBench](https://zapier.com/benchmarks), an open benchmark that AI labs use to get better at automation.
 
-- **Generative Model Optimisation & Recommendation**: LinUCB contextual bandit picks the best generator from user prompt and page context and learns from clicks. +20% over baseline, +30% on vendor models. Purpose-built traffic-routing doubled scientist deployment velocity.
+**Senior Director of AI** :: Shutterstock :: Dublin, Ireland :: *July 2023 - August 2026*  
+*Reported to CTO. Org of 27 across 3 product teams (Generative Experience, Public API, Optimisation) plus a Principal Engineering group (peak 40).*
 
-- **AI Gateway, Public API & MCP — the orchestration spine**: My teams build the unified AI Gateway and Public API/MCP — the foundational layer for AI across Shutterstock. Routes all third-party calls (OpenAI, Google, others) under one governance layer; runs every AI PR review. Our API-first approach exposes Recommendations and Safety as agent-addressable, powering the Shutterstock Generative Experience, the official Shutterstock app in ChatGPT, and chat-based search — ready for broader consumption.
+Shutterstock is a two-sided stock-media marketplace; Generative AI both disrupted and extended the business model.
 
-- **Safety, Indemnity & Content Authenticity**: Moderation underpins customer indemnity on commercial use of generated assets. Decision automation: 0% → ~60% of Image assets; Video rollout underway. Brand-safety pillars (e.g. child safety) hold ~100% recall at production precision. State-of-the-art AI-content detector distinguishes camera-captured from algorithm-generated content — load-bearing for indemnity decisions and customer trust signals.
+Image generator at 70%+ monthly retention; fastest-growing media on Shutterstock. I owned technical strategy for safe, indemnified GenAI on vendor models (OpenAI, Google, Black Forest Labs, ByteDance, and others), with foundational models previously co-built with Databricks and Nvidia. Three product pillars:
 
-Beyond product, reshaping engineering for the AI-coding era:
+- **Generative Model Optimisation & Recommendation**: LinUCB contextual bandit picked the best generator from user prompt and page context and learned from clicks. +20% over baseline, +30% on vendor models. Purpose-built traffic-routing doubled scientist deployment velocity.
+
+- **AI Gateway, Public API & MCP — the orchestration spine**: My teams built the unified AI Gateway and Public API/MCP — the foundational layer for AI across Shutterstock. Routed all third-party calls (OpenAI, Google, others) under one governance layer; ran every AI PR review. Our API-first approach exposed Recommendations and Safety as agent-addressable, powering the Shutterstock Generative Experience, the official Shutterstock app in ChatGPT, and chat-based search.
+
+- **Safety, Indemnity & Content Authenticity**: Moderation underpinned customer indemnity on commercial use of generated assets. Decision automation: 0% → ~60% of Image assets. Critical brand-safety pillars (e.g. child safety) held ~100% recall at production precision. State-of-the-art AI-content detector distinguished camera-captured from algorithm-generated content — load-bearing for indemnity decisions and customer trust signals.
+
+Beyond product, reshaped engineering for the AI-coding era:
 
 - **AI Community of Practice — Agentic Engineering Adoption**: Drove a company-wide AI Community of Practice rollout. Seeded with the "AI(All)ready" early-adopter cohort, scaled via peer mentorship and automated coding standards, culminated in a hackathon. 75% voluntary adoption across engineering; 45 prototypes produced, 16 adopted into the product and technology roadmap.
 
